@@ -1022,7 +1022,7 @@
   }
  },
  "476040": {
-  "checked_at": 1788741823.9802263,
+  "checked_at": 1796071017.715153,
   "capital": {
    "warning": true,
    "equity": 24844371523,
@@ -1036,14 +1036,26 @@
   },
   "disclosures": [
    {
-    "date": "20260831",
+    "date": "20261102",
+    "title": "[기재정정]주식매수선택권부여에관한신고"
+   },
+   {
+    "date": "20261102",
+    "title": "[기재정정]주식매수선택권부여에관한신고"
+   },
+   {
+    "date": "20261102",
+    "title": "[기재정정]주식매수선택권부여에관한신고"
+   },
+   {
+    "date": "20261006",
     "title": "주식매수선택권부여에관한신고"
    }
   ],
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -2.7826009384957744
+   "per": -2.1465778668395976
   }
  },
  "314130": {
@@ -7321,7 +7333,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": 146.80777436907883
+   "per": 139.81236475488643
   }
  },
  "024910": {
@@ -8193,6 +8205,602 @@
    "management_issue": false,
    "caution_issue": false,
    "per": 11.253842643111765
+  }
+ },
+ "460470": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": true,
+   "equity": 27637468000,
+   "net_income_3y": [
+    -3802595585,
+    -4003437567,
+    -5043515600
+   ],
+   "fiscal_year": "2025",
+   "reason": "3년 연속 당기순손실"
+  },
+  "disclosures": [
+   {
+    "date": "20261125",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   },
+   {
+    "date": "20261117",
+    "title": "주식등의대량보유상황보고서(약식)"
+   },
+   {
+    "date": "20261022",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              "
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -6.636053707509893
+  }
+ },
+ "083790": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": true,
+   "equity": 118675172720,
+   "net_income_3y": [
+    -12512263343,
+    -51809412540,
+    -50041783082
+   ],
+   "fiscal_year": "2025",
+   "reason": "3년 연속 당기순손실"
+  },
+  "disclosures": [
+   {
+    "date": "20261130",
+    "title": "주식등의대량보유상황보고서(일반)"
+   },
+   {
+    "date": "20261118",
+    "title": "[기재정정]주주총회소집공고"
+   },
+   {
+    "date": "20261117",
+    "title": "주주명부폐쇄기간또는기준일설정              "
+   },
+   {
+    "date": "20261117",
+    "title": "주식병합결정              "
+   },
+   {
+    "date": "20261117",
+    "title": "주주총회소집결의              (임시주주총회)"
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -3.0973347239915103
+  }
+ },
+ "072470": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 211572587232,
+   "net_income_3y": [
+    18970302428,
+    1328333380,
+    15174927692
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261030",
+    "title": "타인에대한채무보증결정(자회사의 주요경영사항)              "
+   },
+   {
+    "date": "20261015",
+    "title": "주요사항보고서(타법인주식및출자증권양수결정)(자회사의 주요경영사항)              "
+   },
+   {
+    "date": "20261015",
+    "title": "타법인주식및출자증권처분결정              "
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": 1.6527404441229818
+  }
+ },
+ "331920": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 23018340463,
+   "net_income_3y": [
+    -4036458382,
+    12266469564,
+    -3875651433
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261127",
+    "title": "주식등의대량보유상황보고서(약식)"
+   },
+   {
+    "date": "20261126",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              "
+   },
+   {
+    "date": "20261126",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              "
+   },
+   {
+    "date": "20261126",
+    "title": "[기재정정]최대주주변경을수반하는주식담보제공계약체결              "
+   },
+   {
+    "date": "20261124",
+    "title": "주식등의대량보유상황보고서(일반)"
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -13.005807506675787
+  }
+ },
+ "000087": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": null,
+   "reason": "DART 미등록(비상장/코드 불일치 등)"
+  },
+  "disclosures": [],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": null
+  }
+ },
+ "238200": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 45929764827,
+   "net_income_3y": [
+    -192738194,
+    -5395286546,
+    1082151650
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261127",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   },
+   {
+    "date": "20261120",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -94.4312054724348
+  }
+ },
+ "019680": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 281958993407,
+   "net_income_3y": [
+    -37197347787,
+    4036525923,
+    -96293719398
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261008",
+    "title": "자기주식처분결과보고서"
+   },
+   {
+    "date": "20261006",
+    "title": "주요사항보고서(자기주식처분결정)"
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -1.5413259186730845
+  }
+ },
+ "000440": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": true,
+   "equity": 52007260586,
+   "net_income_3y": [
+    -1115438841,
+    -943603348,
+    -251207664
+   ],
+   "fiscal_year": "2025",
+   "reason": "3년 연속 당기순손실"
+  },
+  "disclosures": [],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -51.69554948284251
+  }
+ },
+ "464580": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 34299698529,
+   "net_income_3y": [
+    795505380,
+    960402797,
+    -1213001596
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261127",
+    "title": "[기재정정]단일판매ㆍ공급계약체결              "
+   },
+   {
+    "date": "20261106",
+    "title": "단기차입금증가결정              "
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": 25.104301073362947
+  }
+ },
+ "206400": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": true,
+   "equity": 71852595478,
+   "net_income_3y": [
+    -24026574843,
+    -3592597930,
+    -7919789348
+   ],
+   "fiscal_year": "2025",
+   "reason": "3년 연속 당기순손실"
+  },
+  "disclosures": [
+   {
+    "date": "20261130",
+    "title": "[기재정정]주주총회소집결의              (임시주주총회)"
+   },
+   {
+    "date": "20261123",
+    "title": "[기재정정]주주총회소집결의              (임시주주총회)"
+   },
+   {
+    "date": "20261123",
+    "title": "단일판매ㆍ공급계약체결              "
+   },
+   {
+    "date": "20261113",
+    "title": "주권매매거래정지해제              (액면병합 주권 변경상장)"
+   },
+   {
+    "date": "20261102",
+    "title": "[기재정정]주식병합결정              "
+   }
+  ],
+  "market_status": {
+   "management_issue": true,
+   "caution_issue": false,
+   "per": -0.777474892116898
+  }
+ },
+ "199480": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": true,
+   "equity": 17941800217,
+   "net_income_3y": [
+    -2763085639,
+    -14229718280,
+    -7978634776
+   ],
+   "fiscal_year": "2025",
+   "reason": "3년 연속 당기순손실"
+  },
+  "disclosures": [
+   {
+    "date": "20261013",
+    "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고"
+   },
+   {
+    "date": "20261012",
+    "title": "단일판매ㆍ공급계약체결              "
+   },
+   {
+    "date": "20261007",
+    "title": "[기재정정]주식매수선택권부여에관한신고"
+   },
+   {
+    "date": "20261006",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -11.015516403253978
+  }
+ },
+ "007570": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 241408583441,
+   "net_income_3y": [
+    7132764228,
+    9282193024,
+    -2030394390
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261105",
+    "title": "[기재정정]기술도입ㆍ이전ㆍ제휴계약체결(자율공시)              "
+   },
+   {
+    "date": "20261102",
+    "title": "주식등의대량보유상황보고서(일반)"
+   },
+   {
+    "date": "20261008",
+    "title": "[기재정정]불성실공시법인지정              "
+   },
+   {
+    "date": "20261007",
+    "title": "불성실공시법인지정              "
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": 16.56304013193579
+  }
+ },
+ "003690": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 3683421777221,
+   "net_income_3y": [
+    322041488493,
+    316671748113,
+    283868821363
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261113",
+    "title": "영업(잠정)실적(공정공시)              "
+   },
+   {
+    "date": "20261007",
+    "title": "주식등의대량보유상황보고서(일반)"
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": 6.480765524580431
+  }
+ },
+ "061040": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 186036634076,
+   "net_income_3y": [
+    -30470680477,
+    -20271299819,
+    1527784712
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261124",
+    "title": "임원ㆍ주요주주특정증권등거래계획보고서"
+   },
+   {
+    "date": "20261118",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   },
+   {
+    "date": "20261118",
+    "title": "주식등의대량보유상황보고서(일반)"
+   },
+   {
+    "date": "20261113",
+    "title": "주식등의대량보유상황보고서(약식)"
+   },
+   {
+    "date": "20261112",
+    "title": "증권발행결과(자율공시)              "
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -2.3848129399292772
+  }
+ },
+ "032790": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 33686966849,
+   "net_income_3y": [
+    -16330139504,
+    2859991080,
+    -21492769083
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261125",
+    "title": "[기재정정]주요사항보고서(전환사채권발행결정)"
+   },
+   {
+    "date": "20261117",
+    "title": "[기재정정]주요사항보고서(전환사채권발행결정)"
+   },
+   {
+    "date": "20261117",
+    "title": "주요사항보고서(전환사채권발행결정)"
+   },
+   {
+    "date": "20261113",
+    "title": "전환사채(해외전환사채포함)발행후만기전사채취득              "
+   },
+   {
+    "date": "20261113",
+    "title": "[기재정정]주식매수선택권부여에관한신고"
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -1.7248826791773866
+  }
+ },
+ "298540": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 392722233598,
+   "net_income_3y": [
+    1024799100,
+    18991375049,
+    52424405163
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261124",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   },
+   {
+    "date": "20261124",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   },
+   {
+    "date": "20261110",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   },
+   {
+    "date": "20261110",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   },
+   {
+    "date": "20261106",
+    "title": "임원ㆍ주요주주특정증권등소유상황보고서"
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": 73.93039160553518
+  }
+ },
+ "045060": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 122962547316,
+   "net_income_3y": [
+    5623660962,
+    8004820821,
+    8967177614
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": 5.332343856187111
+  }
+ },
+ "000490": {
+  "checked_at": 1796071017.715153,
+  "capital": {
+   "warning": false,
+   "equity": 646506208741,
+   "net_income_3y": [
+    -29871783649,
+    -45134481978,
+    11919509695
+   ],
+   "fiscal_year": "2025",
+   "reason": null
+  },
+  "disclosures": [
+   {
+    "date": "20261127",
+    "title": "기업설명회(IR)개최(안내공시)              "
+   },
+   {
+    "date": "20261127",
+    "title": "주요사항보고서(유상증자결정)"
+   },
+   {
+    "date": "20261030",
+    "title": "유상증자또는주식관련사채등의발행결과(자율공시)              "
+   },
+   {
+    "date": "20261027",
+    "title": "[기재정정]주요사항보고서(전환사채권발행결정)"
+   },
+   {
+    "date": "20261026",
+    "title": "[기재정정]타법인주식및출자증권취득결정              "
+   }
+  ],
+  "market_status": {
+   "management_issue": false,
+   "caution_issue": false,
+   "per": -4.863700182994051
   }
  }
 }
