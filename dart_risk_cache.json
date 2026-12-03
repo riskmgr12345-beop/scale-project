@@ -1055,7 +1055,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -2.1465778668395976
+   "per": NaN
   }
  },
  "314130": {
@@ -7333,7 +7333,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": 139.81236475488643
+   "per": NaN
   }
  },
  "024910": {
@@ -8237,7 +8237,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -6.636053707509893
+   "per": NaN
   }
  },
  "083790": {
@@ -8278,7 +8278,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -3.0973347239915103
+   "per": NaN
   }
  },
  "072470": {
@@ -8311,7 +8311,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": 1.6527404441229818
+   "per": NaN
   }
  },
  "331920": {
@@ -8352,7 +8352,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -13.005807506675787
+   "per": NaN
   }
  },
  "000087": {
@@ -8394,7 +8394,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -94.4312054724348
+   "per": NaN
   }
  },
  "019680": {
@@ -8423,7 +8423,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -1.5413259186730845
+   "per": NaN
   }
  },
  "000440": {
@@ -8443,7 +8443,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -51.69554948284251
+   "per": NaN
   }
  },
  "464580": {
@@ -8472,7 +8472,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": 25.104301073362947
+   "per": NaN
   }
  },
  "206400": {
@@ -8513,7 +8513,7 @@
   "market_status": {
    "management_issue": true,
    "caution_issue": false,
-   "per": -0.777474892116898
+   "per": NaN
   }
  },
  "199480": {
@@ -8550,7 +8550,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -11.015516403253978
+   "per": NaN
   }
  },
  "007570": {
@@ -8587,7 +8587,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": 16.56304013193579
+   "per": NaN
   }
  },
  "003690": {
@@ -8616,7 +8616,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": 6.480765524580431
+   "per": NaN
   }
  },
  "061040": {
@@ -8657,7 +8657,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -2.3848129399292772
+   "per": NaN
   }
  },
  "032790": {
@@ -8698,7 +8698,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -1.7248826791773866
+   "per": NaN
   }
  },
  "298540": {
@@ -8739,7 +8739,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": 73.93039160553518
+   "per": NaN
   }
  },
  "045060": {
@@ -8759,7 +8759,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": 5.332343856187111
+   "per": NaN
   }
  },
  "000490": {
@@ -8800,7 +8800,7 @@
   "market_status": {
    "management_issue": false,
    "caution_issue": false,
-   "per": -4.863700182994051
+   "per": NaN
   }
  }
 }
